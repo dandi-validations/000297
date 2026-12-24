@@ -1,0 +1,150 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:12:08,965 [    INFO] Validating 118 files
+2026-12-24 14:12:19,062 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:19,869 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:19,920 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:20,430 [    INFO] [1/118] sub-X2019-11-28-2019-11-28-0079/sub-X2019-11-28-2019-11-28-0079_icephys.nwb: 2 issues
+2026-12-24 14:12:20,699 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:20,710 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:20,909 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:20,959 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:21,068 [    INFO] [2/118] sub-1913-2019-11-26-0006/sub-1913-2019-11-26-0006_icephys.nwb: 2 issues
+2026-12-24 14:12:21,205 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:12:21,294 [    INFO] [3/118] sub-1911-19o10054/sub-1911-19o10054_icephys.nwb: 2 issues
+2026-12-24 14:12:22,348 [    INFO] [4/118] sub-X2016-02-25-2016-02-25-0007/sub-X2016-02-25-2016-02-25-0007_icephys.nwb: 1 issue
+2026-12-24 14:12:22,496 [    INFO] [5/118] sub-X2019-01-28-19128003/sub-X2019-01-28-19128003_icephys.nwb: 1 issue
+2026-12-24 14:12:22,599 [    INFO] [6/118] sub-X2019-01-29-19129004/sub-X2019-01-29-19129004_icephys.nwb: 1 issue
+2026-12-24 14:12:22,949 [    INFO] [7/118] sub-X2019-03-20-19320025/sub-X2019-03-20-19320025_icephys.nwb: 1 issue
+2026-12-24 14:12:23,069 [    INFO] [8/118] sub-X2019-01-28-19128061/sub-X2019-01-28-19128061_icephys.nwb: 1 issue
+2026-12-24 14:12:23,655 [    INFO] [9/118] sub-X2019-11-28-2019-11-28-0119/sub-X2019-11-28-2019-11-28-0119_icephys.nwb: 2 issues
+2026-12-24 14:12:24,115 [    INFO] [10/118] sub-1815-18426017/sub-1815-18426017_icephys.nwb: 1 issue
+2026-12-24 14:12:26,205 [    INFO] [11/118] sub-1913-2019-11-26-0037/sub-1913-2019-11-26-0037_icephys.nwb: 2 issues
+2026-12-24 14:12:26,985 [    INFO] [12/118] sub-X2019-01-29-19129015/sub-X2019-01-29-19129015_icephys.nwb: 1 issue
+2026-12-24 14:12:27,467 [    INFO] [13/118] sub-X2019-11-26-2019-11-26-0110/sub-X2019-11-26-2019-11-26-0110_icephys.nwb: 2 issues
+2026-12-24 14:12:27,748 [    INFO] [14/118] sub-X2019-01-29-19129052/sub-X2019-01-29-19129052_icephys.nwb: 1 issue
+2026-12-24 14:12:27,770 [    INFO] [15/118] sub-X2016-02-04-2016-02-04-0045/sub-X2016-02-04-2016-02-04-0045_icephys.nwb: 1 issue
+2026-12-24 14:12:27,829 [    INFO] [16/118] sub-X2015-10-08-15o08002/sub-X2015-10-08-15o08002_icephys.nwb: 1 issue
+2026-12-24 14:12:28,276 [    INFO] [17/118] sub-1909-19328009/sub-1909-19328009_icephys.nwb: 1 issue
+2026-12-24 14:12:28,381 [    INFO] [18/118] sub-1909-19328046/sub-1909-19328046_icephys.nwb: 1 issue
+2026-12-24 14:12:30,547 [    INFO] [19/118] sub-1912-2019-11-04-0083/sub-1912-2019-11-04-0083_icephys.nwb: 2 issues
+2026-12-24 14:12:30,885 [    INFO] [20/118] sub-1913-2019-11-26-0019/sub-1913-2019-11-26-0019_icephys.nwb: 2 issues
+2026-12-24 14:12:31,158 [    INFO] [21/118] sub-X2019-03-20-19320017/sub-X2019-03-20-19320017_icephys.nwb: 1 issue
+2026-12-24 14:12:31,773 [    INFO] [22/118] sub-X2015-11-09-2015-11-09-0107/sub-X2015-11-09-2015-11-09-0107_icephys.nwb: 1 issue
+2026-12-24 14:12:31,980 [    INFO] [23/118] sub-1808-18320021/sub-1808-18320021_icephys.nwb: 1 issue
+2026-12-24 14:12:32,313 [    INFO] [24/118] sub-X2020-01-27-2020-01-27-0038/sub-X2020-01-27-2020-01-27-0038_icephys.nwb: 2 issues
+2026-12-24 14:12:32,725 [    INFO] [25/118] sub-X2020-01-06-2020-01-06-0048/sub-X2020-01-06-2020-01-06-0048_icephys.nwb: 2 issues
+2026-12-24 14:12:33,413 [    INFO] [26/118] sub-X2016-02-25-2016-02-25-0255/sub-X2016-02-25-2016-02-25-0255_icephys.nwb: 1 issue
+2026-12-24 14:12:34,622 [    INFO] [27/118] sub-1911-19o10010/sub-1911-19o10010_icephys.nwb: 2 issues
+2026-12-24 14:12:35,548 [    INFO] [28/118] sub-1813-18329014/sub-1813-18329014_icephys.nwb: 1 issue
+2026-12-24 14:12:36,166 [    INFO] [29/118] sub-1902-19128040/sub-1902-19128040_icephys.nwb: 1 issue
+2026-12-24 14:12:36,648 [    INFO] [30/118] sub-X2019-01-22-19122017/sub-X2019-01-22-19122017_icephys.nwb: 1 issue
+2026-12-24 14:12:37,214 [    INFO] [31/118] sub-1906-19228068/sub-1906-19228068_icephys.nwb: 1 issue
+2026-12-24 14:12:37,444 [    INFO] [32/118] sub-X2020-01-06-2020-01-06-0082/sub-X2020-01-06-2020-01-06-0082_icephys.nwb: 2 issues
+2026-12-24 14:12:37,616 [    INFO] [33/118] sub-X2015-10-08-15o08022/sub-X2015-10-08-15o08022_icephys.nwb: 1 issue
+2026-12-24 14:12:37,954 [    INFO] [34/118] sub-1809-18320031/sub-1809-18320031_icephys.nwb: 1 issue
+2026-12-24 14:12:39,877 [    INFO] [35/118] sub-1914-2019-11-28-0010/sub-1914-2019-11-28-0010_icephys.nwb: 2 issues
+2026-12-24 14:12:40,236 [    INFO] [36/118] sub-X2019-01-22-19122003/sub-X2019-01-22-19122003_icephys.nwb: 1 issue
+2026-12-24 14:12:40,766 [    INFO] [37/118] sub-X2019-03-20-19320024/sub-X2019-03-20-19320024_icephys.nwb: 1 issue
+2026-12-24 14:12:41,125 [    INFO] [38/118] sub-X2016-02-25-2016-02-25-0082/sub-X2016-02-25-2016-02-25-0082_icephys.nwb: 1 issue
+2026-12-24 14:12:41,210 [    INFO] [39/118] sub-1813-18329051/sub-1813-18329051_icephys.nwb: 1 issue
+2026-12-24 14:12:42,344 [    INFO] [40/118] sub-X2019-01-29-19129069/sub-X2019-01-29-19129069_icephys.nwb: 1 issue
+2026-12-24 14:12:42,533 [    INFO] [41/118] sub-X2016-02-04-2016-02-04-0042/sub-X2016-02-04-2016-02-04-0042_icephys.nwb: 1 issue
+2026-12-24 14:12:42,665 [    INFO] [42/118] sub-X2015-10-08-15o08017/sub-X2015-10-08-15o08017_icephys.nwb: 1 issue
+2026-12-24 14:12:43,954 [    INFO] [43/118] sub-1914-2019-11-28-0038/sub-1914-2019-11-28-0038_icephys.nwb: 2 issues
+2026-12-24 14:12:44,127 [    INFO] [44/118] sub-X2015-10-08-15o08020/sub-X2015-10-08-15o08020_icephys.nwb: 1 issue
+2026-12-24 14:12:44,793 [    INFO] [45/118] sub-X2020-01-28-2020-01-28-0008/sub-X2020-01-28-2020-01-28-0008_icephys.nwb: 2 issues
+2026-12-24 14:12:44,830 [    INFO] [46/118] sub-X2015-10-08-15o08032/sub-X2015-10-08-15o08032_icephys.nwb: 1 issue
+2026-12-24 14:12:45,698 [    INFO] [47/118] sub-X2019-01-29-19129024/sub-X2019-01-29-19129024_icephys.nwb: 1 issue
+2026-12-24 14:12:46,212 [    INFO] [48/118] sub-X2019-11-26-2019-11-26-0094/sub-X2019-11-26-2019-11-26-0094_icephys.nwb: 2 issues
+2026-12-24 14:12:47,459 [    INFO] [49/118] sub-1912-2019-11-04-0001/sub-1912-2019-11-04-0001_icephys.nwb: 2 issues
+2026-12-24 14:12:47,546 [    INFO] [50/118] sub-X2019-01-29-19129043/sub-X2019-01-29-19129043_icephys.nwb: 1 issue
+2026-12-24 14:12:47,730 [    INFO] [51/118] sub-X2016-01-28-2016-01-28-0004/sub-X2016-01-28-2016-01-28-0004_icephys.nwb: 1 issue
+2026-12-24 14:12:48,631 [    INFO] [52/118] sub-1803-18220008/sub-1803-18220008_icephys.nwb: 1 issue
+2026-12-24 14:12:48,698 [    INFO] [53/118] sub-X2019-11-28-2019-11-28-0093/sub-X2019-11-28-2019-11-28-0093_icephys.nwb: 2 issues
+2026-12-24 14:12:49,093 [    INFO] [54/118] sub-X2016-02-29-2016-02-29-0032/sub-X2016-02-29-2016-02-29-0032_icephys.nwb: 1 issue
+2026-12-24 14:12:49,664 [    INFO] [55/118] sub-X2015-11-09-2015-11-09-0017/sub-X2015-11-09-2015-11-09-0017_icephys.nwb: 1 issue
+2026-12-24 14:12:49,984 [    INFO] [56/118] sub-1822-18o22020/sub-1822-18o22020_icephys.nwb: 1 issue
+2026-12-24 14:12:51,586 [    INFO] [57/118] sub-X2016-02-25-2016-02-25-0134/sub-X2016-02-25-2016-02-25-0134_icephys.nwb: 1 issue
+2026-12-24 14:12:51,834 [    INFO] [58/118] sub-X2016-03-01-2016-03-01-0047/sub-X2016-03-01-2016-03-01-0047_icephys.nwb: 1 issue
+2026-12-24 14:12:52,671 [    INFO] [59/118] sub-X2016-02-04-2016-02-04-0029/sub-X2016-02-04-2016-02-04-0029_icephys.nwb: 1 issue
+2026-12-24 14:12:52,910 [    INFO] [60/118] sub-1906-19228044/sub-1906-19228044_icephys.nwb: 1 issue
+2026-12-24 14:12:54,138 [    INFO] [61/118] sub-X2019-01-29-19129022/sub-X2019-01-29-19129022_icephys.nwb: 1 issue
+2026-12-24 14:12:54,457 [    INFO] [62/118] sub-1902-19128006/sub-1902-19128006_icephys.nwb: 1 issue
+2026-12-24 14:12:55,298 [    INFO] [63/118] sub-X2019-03-20-19320001/sub-X2019-03-20-19320001_icephys.nwb: 1 issue
+2026-12-24 14:12:55,350 [    INFO] [64/118] sub-1909-19328034/sub-1909-19328034_icephys.nwb: 1 issue
+2026-12-24 14:12:55,870 [    INFO] [65/118] sub-X2020-01-06-2020-01-06-0017/sub-X2020-01-06-2020-01-06-0017_icephys.nwb: 2 issues
+2026-12-24 14:12:56,225 [    INFO] [66/118] sub-X2020-01-28-2020-01-28-0017/sub-X2020-01-28-2020-01-28-0017_icephys.nwb: 2 issues
+2026-12-24 14:12:56,811 [    INFO] [67/118] sub-X2016-02-25-2016-02-25-0073/sub-X2016-02-25-2016-02-25-0073_icephys.nwb: 1 issue
+2026-12-24 14:12:56,925 [    INFO] [68/118] sub-X2019-03-20-19320041/sub-X2019-03-20-19320041_icephys.nwb: 1 issue
+2026-12-24 14:12:57,512 [    INFO] [69/118] sub-X2016-01-28-2016-01-28-0019/sub-X2016-01-28-2016-01-28-0019_icephys.nwb: 1 issue
+2026-12-24 14:12:58,136 [    INFO] [70/118] sub-1803-18220019/sub-1803-18220019_icephys.nwb: 1 issue
+2026-12-24 14:13:00,126 [    INFO] [71/118] sub-X2016-03-03-2016-03-03-0002/sub-X2016-03-03-2016-03-03-0002_icephys.nwb: 1 issue
+2026-12-24 14:13:00,454 [    INFO] [72/118] sub-X2016-03-03-2016-03-03-0054/sub-X2016-03-03-2016-03-03-0054_icephys.nwb: 1 issue
+2026-12-24 14:13:00,484 [    INFO] [73/118] sub-X2015-11-09-2015-11-09-0106/sub-X2015-11-09-2015-11-09-0106_icephys.nwb: 1 issue
+2026-12-24 14:13:00,694 [    INFO] [74/118] sub-X2020-01-28-2020-01-28-0029/sub-X2020-01-28-2020-01-28-0029_icephys.nwb: 2 issues
+2026-12-24 14:13:01,454 [    INFO] [75/118] sub-X2016-03-03-2016-03-03-0103/sub-X2016-03-03-2016-03-03-0103_icephys.nwb: 1 issue
+2026-12-24 14:13:02,978 [    INFO] [76/118] sub-1909-19328019/sub-1909-19328019_icephys.nwb: 1 issue
+2026-12-24 14:13:03,810 [    INFO] [77/118] sub-1907-19319025/sub-1907-19319025_icephys.nwb: 1 issue
+2026-12-24 14:13:03,930 [    INFO] [78/118] sub-X2020-01-06-2020-01-06-0090/sub-X2020-01-06-2020-01-06-0090_icephys.nwb: 2 issues
+2026-12-24 14:13:04,232 [    INFO] [79/118] sub-X2015-10-08-15o08007/sub-X2015-10-08-15o08007_icephys.nwb: 1 issue
+2026-12-24 14:13:04,692 [    INFO] [80/118] sub-X2020-01-27-2020-01-27-0002/sub-X2020-01-27-2020-01-27-0002_icephys.nwb: 2 issues
+2026-12-24 14:13:05,026 [    INFO] [81/118] sub-X2015-10-08-15o08038/sub-X2015-10-08-15o08038_icephys.nwb: 1 issue
+2026-12-24 14:13:05,027 [    INFO] [82/118] sub-X2020-01-27-2020-01-27-0042/sub-X2020-01-27-2020-01-27-0042_icephys.nwb: 2 issues
+2026-12-24 14:13:05,505 [    INFO] [83/118] sub-1903-19129058/sub-1903-19129058_icephys.nwb: 1 issue
+2026-12-24 14:13:07,785 [    INFO] [84/118] sub-X2019-01-29-19129040/sub-X2019-01-29-19129040_icephys.nwb: 1 issue
+2026-12-24 14:13:08,722 [    INFO] [85/118] sub-X2020-03-02-2020-03-02-0023/sub-X2020-03-02-2020-03-02-0023_icephys.nwb: 2 issues
+2026-12-24 14:13:08,944 [    INFO] [86/118] sub-1808-18320005/sub-1808-18320005_icephys.nwb: 1 issue
+2026-12-24 14:13:09,421 [    INFO] [87/118] sub-X2016-01-28-2016-01-28-0012/sub-X2016-01-28-2016-01-28-0012_icephys.nwb: 1 issue
+2026-12-24 14:13:09,564 [    INFO] [88/118] sub-X2016-02-04-2016-02-04-0033/sub-X2016-02-04-2016-02-04-0033_icephys.nwb: 1 issue
+2026-12-24 14:13:09,901 [    INFO] [89/118] sub-X2015-10-08-15o08011/sub-X2015-10-08-15o08011_icephys.nwb: 1 issue
+2026-12-24 14:13:10,218 [    INFO] [90/118] sub-X2019-03-20-19320030/sub-X2019-03-20-19320030_icephys.nwb: 1 issue
+2026-12-24 14:13:10,644 [    INFO] [91/118] sub-X2019-01-29-19129057/sub-X2019-01-29-19129057_icephys.nwb: 1 issue
+2026-12-24 14:13:11,673 [    INFO] [92/118] sub-X2016-02-04-2016-02-04-0009/sub-X2016-02-04-2016-02-04-0009_icephys.nwb: 1 issue
+2026-12-24 14:13:13,238 [    INFO] [93/118] sub-X2016-02-04-2016-02-04-0021/sub-X2016-02-04-2016-02-04-0021_icephys.nwb: 1 issue
+2026-12-24 14:13:13,301 [    INFO] [94/118] sub-X2020-01-06-2020-01-06-0063/sub-X2020-01-06-2020-01-06-0063_icephys.nwb: 2 issues
+2026-12-24 14:13:13,440 [    INFO] [95/118] sub-X2015-11-09-2015-11-09-0078/sub-X2015-11-09-2015-11-09-0078_icephys.nwb: 1 issue
+2026-12-24 14:13:14,454 [    INFO] [96/118] sub-1822-18o22001/sub-1822-18o22001_icephys.nwb: 1 issue
+2026-12-24 14:13:14,582 [    INFO] [97/118] sub-X2016-02-29-2016-02-29-0065/sub-X2016-02-29-2016-02-29-0065_icephys.nwb: 1 issue
+2026-12-24 14:13:14,798 [    INFO] [98/118] sub-X2020-01-27-2020-01-27-0008/sub-X2020-01-27-2020-01-27-0008_icephys.nwb: 2 issues
+2026-12-24 14:13:14,855 [    INFO] [99/118] sub-X2015-11-09-2015-11-09-0053/sub-X2015-11-09-2015-11-09-0053_icephys.nwb: 1 issue
+2026-12-24 14:13:15,575 [    INFO] [100/118] sub-1906-19228058/sub-1906-19228058_icephys.nwb: 1 issue
+2026-12-24 14:13:17,334 [    INFO] [101/118] sub-1911-19o10045/sub-1911-19o10045_icephys.nwb: 2 issues
+2026-12-24 14:13:17,337 [    INFO] [102/118] sub-X2020-01-06-2020-01-06-0095/sub-X2020-01-06-2020-01-06-0095_icephys.nwb: 2 issues
+2026-12-24 14:13:17,946 [    INFO] [103/118] sub-X2016-02-25-2016-02-25-0005/sub-X2016-02-25-2016-02-25-0005_icephys.nwb: 1 issue
+2026-12-24 14:13:18,163 [    INFO] [104/118] sub-X2019-01-28-19128068/sub-X2019-01-28-19128068_icephys.nwb: 1 issue
+2026-12-24 14:13:18,811 [    INFO] [105/118] sub-1813-18329044/sub-1813-18329044_icephys.nwb: 1 issue
+2026-12-24 14:13:18,880 [    INFO] [106/118] sub-X2015-11-09-2015-11-09-0003/sub-X2015-11-09-2015-11-09-0003_icephys.nwb: 1 issue
+2026-12-24 14:13:19,338 [    INFO] [107/118] sub-1813-18329062/sub-1813-18329062_icephys.nwb: 1 issue
+2026-12-24 14:13:20,516 [    INFO] [108/118] sub-X2016-03-03-2016-03-03-0100/sub-X2016-03-03-2016-03-03-0100_icephys.nwb: 1 issue
+2026-12-24 14:13:21,128 [    INFO] [109/118] sub-1802-18201004/sub-1802-18201004_icephys.nwb: 1 issue
+2026-12-24 14:13:21,596 [    INFO] [110/118] sub-X2019-01-22-19122026/sub-X2019-01-22-19122026_icephys.nwb: 1 issue
+2026-12-24 14:13:21,672 [    INFO] [111/118] sub-X2019-01-22-19122024/sub-X2019-01-22-19122024_icephys.nwb: 1 issue
+2026-12-24 14:13:21,992 [    INFO] [112/118] sub-X2016-03-01-2016-03-01-0000/sub-X2016-03-01-2016-03-01-0000_icephys.nwb: 1 issue
+2026-12-24 14:13:23,124 [    INFO] [113/118] sub-1909-19328001/sub-1909-19328001_icephys.nwb: 1 issue
+2026-12-24 14:13:24,956 [    INFO] [114/118] sub-1911-19o10065/sub-1911-19o10065_icephys.nwb: 2 issues
+2026-12-24 14:13:25,052 [    INFO] [115/118] sub-1802-18201011/sub-1802-18201011_icephys.nwb: 1 issue
+2026-12-24 14:13:25,827 [    INFO] [116/118] sub-X2016-02-04-2016-02-04-0018/sub-X2016-02-04-2016-02-04-0018_icephys.nwb: 1 issue
+2026-12-24 14:13:26,223 [    INFO] [117/118] sub-1903-19129072/sub-1903-19129072_icephys.nwb: 1 issue
+2026-12-24 14:13:26,317 [    INFO] [118/118] sub-1908-19320022/sub-1908-19320022_icephys.nwb: 1 issue
+2026-12-24 14:13:27,698 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 266
+By severity:
+  WARNING: 148
+  INFO: 118
+By validator:
+  nwbinspector: 148
+  dandi: 118
+By standard:
+  N/A: 148
+  DANDI-LAYOUT: 118
+2026-12-24 14:13:27,699 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.12.06Z-3870.log
+2026-12-24 14:13:28,370 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.13.28Z-30886.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
